@@ -1,0 +1,64 @@
+body {
+    background: aliceblue;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#form-box {
+    display: flex;
+    flex-direction: column;
+    background: white;
+    margin: 8px;
+    padding: 16px;
+    align-items: center;
+    gap: 8px;
+    min-height: 250px;
+    width: 500px;
+    border-radius: 8px;
+}
+
+#url-box {
+    padding: 6px;
+    width: 80%;
+    margin-top: 2px;
+}
+
+#download-button {
+    background: blue;
+    color: white;
+    margin-bottom: 8px;
+    padding: 6px 12px;
+    border: none;
+    border-radius: 4px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+#download-button:hover {
+    background: darkblue;
+    transform: scale(1.03);
+}
+
+#download-button:hover:not(:disabled) {
+    background: darkblue;
+    transform: scale(1.03);
+}
+
+#download-button:disabled {
+    background: grey;
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+
+#video-details {
+    background: lightgrey;
+    max-width: 350px;
+    padding: 6px 10px;
+    border: 1px solid black;
+    border-radius: 6px;
+}
+
+#video-details:empty {
+    display: none;
+}
